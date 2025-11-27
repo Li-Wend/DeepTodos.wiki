@@ -15,6 +15,8 @@ Frontend
 
 ## Learning Notes
 
+[Learning Notes](https://github.com/Jarod-father/DeepTodos/wiki/Learning-Notes)
+
 ## Problem Solutions
 
 ## API Documentation
