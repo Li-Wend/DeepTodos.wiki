@@ -1,4 +1,4 @@
-Welcome to the DeepTodos wiki!
+欢迎来到 DeepTodos wiki!
 
 ## 项目概述
 
