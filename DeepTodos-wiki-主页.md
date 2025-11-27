@@ -15,7 +15,7 @@
 
 ## 学习笔记
 
-[Learning Notes](https://github.com/Jarod-father/DeepTodos/wiki/Learning-Notes)
+[Learning Notes](https://github.com/Jarod-father/DeepTodos/wiki/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0)
 
 ## 问题解决方案
 
