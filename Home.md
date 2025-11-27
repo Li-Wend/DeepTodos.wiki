@@ -18,3 +18,5 @@ Frontend
 ## Problem Solutions
 
 ## API Documentation
+
+Daily work logs summary into page: [Design Log Summary](https://github.com/Jarod-father/DeepTodos/wiki/Design-Log-Summary)
