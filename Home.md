@@ -22,9 +22,9 @@ DeepTodos是一个现代化的个人生产力工具，旨在通过系统化的�
 
 核心框架
 
-* venv 虚拟环境搭建
-* FastAPI​ - 现代、快速（高性能）的 Web 框架
+* uv - 项目管理
 * Python 3.8+​ - 编程语言
+* FastAPI​ - 现代、快速（高性能）的 Web 框架
 * FastAPI-Users​ - 用户认证管理库
 
 </details>
