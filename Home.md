@@ -58,6 +58,8 @@ TODO: 开发流程:
 
 TODO: Docker从头开始配置项目。如何使用Docker？
 
+TODO: uv 安装以及项目部署到本地...
+
 [DeepTodos后端开发指南](https://github.com/Jarod-father/DeepTodos/wiki/%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
 
 [DeepTodos前端开发指南](https://github.com/Jarod-father/DeepTodos/wiki/%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
