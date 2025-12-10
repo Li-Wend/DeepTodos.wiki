@@ -35,7 +35,8 @@ DeepTodos是一个现代化的个人生产力工具，旨在通过系统化的�
 
 核心框架
 
-* Vite 脚手架搭建
+* pnpm - 项目搭建与依赖管理
+* Vite - 脚手架搭建
 * Vue3 + Composition API - 现代、轻量、性能好
 * Vue Router - 处理前端路由
 * Pinia - 状态管理
