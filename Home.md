@@ -54,15 +54,60 @@ DeepTodos是一个现代化的个人生产力工具，旨在通过系统化的�
 
 开发指南文档旨在为所有开发人员提供统一、标准的开发规范、环境配置、工作流程和最佳实践。确保团队成员能够快速上手，保持代码风格一致，提高协作效率和项目可维护性。
 
-TODO: 开发流程:
+**开发环境设置**
 
-TODO: Docker从头开始配置项目。如何使用Docker？
+TODO: Docker从头开始配置项目。如何使用Docker？现阶段不考虑使用 Docker 对项目进行管理。
 
-TODO: uv 安装以及项目部署到本地...
+* Python版本：3.13
 
-[DeepTodos后端开发指南](https://github.com/Jarod-father/DeepTodos/wiki/%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
+```bash
+git clone https://github.com/Jarod-father/DeepTodos.git
+cd deeptodos
+```
 
-[DeepTodos前端开发指南](https://github.com/Jarod-father/DeepTodos/wiki/%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
+**后端**
+
+* 安装 uv
+
+```bash
+# 方法一
+pip install uv
+# 方法二
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+* 安装 DeepTodos 后端所有依赖
+
+```bash
+uv sync  # 这会根据 uv.lock 安装所有依赖
+```
+
+* 运行应用
+
+```bash
+uv run main.py
+```
+
+* 同步依赖变化的流程：
+
+> 1. 开发者A添加新依赖：
+
+```bash
+uv add <new package>
+```
+
+> 2. 提交 pyproject.toml和 uv.lock
+
+
+> 3. 开发者B拉取更新后：
+
+```bash
+uv sync
+```
+
+
+**前端**
+
 
 ***
 
