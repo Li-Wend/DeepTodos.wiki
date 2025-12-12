@@ -56,18 +56,23 @@ DeepTodos是一个现代化的个人生产力工具，旨在通过系统化的�
 
 开发指南文档旨在为所有开发人员提供统一、标准的开发规范、环境配置、工作流程和最佳实践。确保团队成员能够快速上手，保持代码风格一致，提高协作效率和项目可维护性。
 
-**开发环境设置**
+<details>
+
+<summary><h3>开发环境设置(点击查看详情)</h3></summary>
 
 TODO: Docker从头开始配置项目。如何使用Docker？现阶段不考虑使用 Docker 对项目进行管理。
 
-* Python版本：3.13
+TODO 如何保证其他人也是用相同的Python 版本  Python版本：3.13
 
+**克隆项目**
 ```bash
 git clone https://github.com/Jarod-father/DeepTodos.git
 cd deeptodos
 ```
 
 **后端**
+
+* cd .\backend\deeptodos\
 
 * 安装 uv
 
@@ -92,16 +97,16 @@ uv run main.py
 
 * 同步依赖变化的流程：
 
-> 1. 开发者A添加新依赖：
+* _- 开发者A添加新依赖：_
 
 ```bash
 uv add <new package>
 ```
 
-> 2. 提交 pyproject.toml和 uv.lock
+* _- 提交 pyproject.toml和 uv.lock_
 
 
-> 3. 开发者B拉取更新后：
+* _- 开发者B拉取更新后：_
 
 ```bash
 uv sync
@@ -110,6 +115,70 @@ uv sync
 
 **前端**
 
+* cd .\frontend\deeptodos\
+
+* **安装 nvm (nvm 的安装方法取决于您的操作系统)**
+
+* _- macOS / Linux_
+
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+```
+
+* _- Windows_
+
+* _请安装独立的 nvm-windows版本。访问其 [GitHub 发布页面](https://github.com/coreybutler/nvm-windows/releases)，下载并运行 .exe安装程序。_
+
+* _- 安装后，重新打开终端，运行 nvm -v验证。_
+
+* **根据 .nvmrc 文件获取该项目推荐使用的 Node 版本**
+
+* _- 安装指定版本：nvm install 18.0.0_
+
+* _- 切换版本：nvm use 16.14.0_
+
+* _- 查看已安装版本：nvm list_
+
+* **安装 pnpm**
+
+```bash
+npm install -g pnpm
+```
+
+* 初始化项目
+
+```bash
+pnpm init
+```
+
+* 安装依赖
+
+```bash
+pnpm install 
+# 或
+pnpm i
+```
+
+* 运行应用
+
+```bash
+pnpm dev
+```
+
+* 同步依赖变化的流程：
+
+```bash
+# 1. 添加新依赖
+pnpm add <package-name>
+# 2. 更新指定包
+pnpm update <package-name>
+# 3. 移除不需要的包
+pnpm remove <package-name>
+# 4. 执行安装，同步所有变更到 node_modules
+pnpm install
+```
+
+</details>
 
 ***
 
