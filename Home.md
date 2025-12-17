@@ -42,11 +42,8 @@ DeepTodos是一个现代化的个人生产力工具，旨在通过系统化的�
 * Vue Router - 处理前端路由
 * Pinia - 状态管理
 * Axios - HTTP客户端
-
-...
-* TODO: Element Plus / Vuetify / Quasar / PrimeVue 选择哪个？
-表单处理
-* TODO VeeValidate 是什么？
+* Element Plus - UI 组件
+* Pixso - UI 设计与管理
 
 </details>
 
