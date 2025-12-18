@@ -67,7 +67,9 @@ git clone https://github.com/Jarod-father/DeepTodos.git
 cd deeptodos
 ```
 
-**后端**
+<details>
+
+<summary><h3>后端开发环境设置(点击查看详情)</h3></summary>
 
 * cd .\backend\deeptodos\
 
@@ -109,8 +111,11 @@ uv add <new package>
 uv sync
 ```
 
+</details>
 
-**前端**
+<details>
+
+<summary><h3>前端开发环境设置(点击查看详情)</h3></summary>
 
 * cd .\frontend\deeptodos\
 
@@ -174,6 +179,7 @@ pnpm remove <package-name>
 # 4. 执行安装，同步所有变更到 node_modules
 pnpm install
 ```
+</details>
 
 </details>
 
