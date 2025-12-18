@@ -115,7 +115,7 @@ uv sync
 
 <details>
 
-<summary><h3>前端开发环境设置(点击查看详情)</h3></summary>
+<summary><h4>前端开发环境设置(点击查看详情)</h4></summary>
 
 * cd .\frontend\deeptodos\
 
