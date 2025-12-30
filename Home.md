@@ -183,9 +183,13 @@ pnpm install
 
 </details>
 
-### 前端组件规范
+### 前端 UI 设计规范
 
-[前端组件规范](https://github.com/Jarod-father/DeepTodos/wiki/%E5%89%8D%E7%AB%AF%E7%BB%84%E4%BB%B6%E8%A7%84%E8%8C%83)
+使用 Pixso 进行前端 UI 设计。为团队建立一种可持续的、高效的协作秩序。
+
+Pixso 设计文件只有被指定的协作者才有访问权限。
+
+[邀请您加入 Pixso 设计文件「DeepTodos 设计文件」](https://pixso.cn/app/design/i8mKsgtnWmgJ1KeYW4_NPA?file_type=10&icon_type=1&page-id=2%3A2&item-id=24%3A63)
 
 
 ***
