@@ -132,31 +132,35 @@ uv sync
 
 <summary><h4>前端开发环境设置(点击查看详情)</h4></summary>
 
-* cd .\frontend\deeptodos\
+* VS code Terminal 进入如下路径
 
-* **安装 nvm (nvm 的安装方法取决于您的操作系统)**
+```cmd
+cd .\frontend\deeptodos\
+```
 
-* _- macOS / Linux_
+* 安装 nvm (nvm 的安装方法取决于您的操作系统)
+
+> macOS / Linux_
 
 ```bash
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 ```
 
-* _- Windows_
+> Windows
 
-* _请安装独立的 nvm-windows版本。访问其 [GitHub 发布页面](https://github.com/coreybutler/nvm-windows/releases)，下载并运行 .exe安装程序。_
+> 请安装独立的 nvm-windows版本。访问其 [GitHub 发布页面](https://github.com/coreybutler/nvm-windows/releases)，下载并运行 .exe安装程序。
 
-* _- 安装后，重新打开终端，运行 nvm -v验证。_
+> 安装后，重新打开终端，运行 nvm -v验证。
 
-* **根据 .nvmrc 文件获取该项目推荐使用的 Node 版本**
+* 根据 .nvmrc 文件获取该项目推荐使用的 Node 版本
 
-* _- 安装指定版本：nvm install 18.0.0_
+```bash
+nvm install 18.0.0 # 安装指定版本
+nvm use 16.14.0 # 切换版本
+nvm list # 查看已安装版本
+```
 
-* _- 切换版本：nvm use 16.14.0_
-
-* _- 查看已安装版本：nvm list_
-
-* **安装 pnpm**
+* 安装 pnpm
 
 ```bash
 npm install -g pnpm
