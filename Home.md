@@ -24,6 +24,8 @@ DeepTodos是一个现代化的个人生产力工具，旨在通过系统化的�
 
 * uv - 项目管理
 
+* venv - 虚拟环境
+
 * Python 3.8+​ - 编程语言
 
 * FastAPI​ - 现代、快速（高性能）的 Web 框架
@@ -100,7 +102,13 @@ pip install uv
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-* 安装 DeepTodos 后端所有依赖
+* 安装并激活虚拟环境
+
+```bash
+uv venv
+```
+
+* 安装 DeepTodos 后端所有依赖 (确保虚拟环境已经启动)
 
 ```bash
 uv sync  # 这会根据 uv.lock 安装所有依赖
