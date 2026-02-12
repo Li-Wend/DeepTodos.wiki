@@ -23,8 +23,11 @@ DeepTodos是一个现代化的个人生产力工具，旨在通过系统化的�
 核心框架
 
 * uv - 项目管理
+
 * Python 3.8+​ - 编程语言
+
 * FastAPI​ - 现代、快速（高性能）的 Web 框架
+
 * FastAPI-Users​ - 用户认证管理库
 
 </details>
@@ -36,14 +39,26 @@ DeepTodos是一个现代化的个人生产力工具，旨在通过系统化的�
 核心框架
 
 * nvm - 管理 Node 版本
+
 * pnpm - 项目搭建与依赖管理
+
 * Vite - 脚手架搭建
+
 * Vue3 + Composition API - 现代、轻量、性能好
+
 * Vue Router - 处理前端路由
+
+> unplugin-vue-router - 基于文件的自动路由
+
+> vite-plugin-vue-layouts - 全局布局设置
+
 * Pinia - 状态管理
-* Axios - HTTP客户端
-* Element Plus - UI 组件
-* Pixso - UI 设计与管理
+
+* Pixso - UI 设计与管理 - 自定义 UI 组件
+
+* Typescript
+
+* SCSS
 
 </details>
 
