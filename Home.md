@@ -222,6 +222,10 @@ Pixso 设计文件只有被指定的协作者才有访问权限。
 
 ## API文档
 
+后端 FastAPI 文档自动生成： 
+
+访问API文档: http://localhost:8000/docs
+
 ***
 
 日常设计工作日志记录: [设计日志摘要](https://github.com/Jarod-father/DeepTodos/wiki/%E8%AE%BE%E8%AE%A1%E6%97%A5%E5%BF%97%E6%91%98%E8%A6%81)
