@@ -110,18 +110,12 @@ uv run main.py
 ```
 
 * 同步依赖变化的流程：
-
-* _- 开发者A添加新依赖：_
-
+> 开发者A添加新依赖：
 ```bash
 uv add <new package>
 ```
-
-* _- 提交 pyproject.toml和 uv.lock_
-
-
-* _- 开发者B拉取更新后：_
-
+> 提交 pyproject.toml和 uv.lock
+> 开发者B拉取更新后：
 ```bash
 uv sync
 ```
