@@ -152,11 +152,11 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 
 > 安装后，重新打开终端，运行 nvm -v验证。
 
-* 根据 .nvmrc 文件获取该项目推荐使用的 Node 版本
+* 根据 .nvmrc 文件获取该项目推荐使用的 Node 版本 (22.18.0 (Currently using 64-bit executable))
 
 ```bash
-nvm install 18.0.0 # 安装指定版本
-nvm use 16.14.0 # 切换版本
+nvm install 22.18.0 # 安装指定版本
+nvm use 16.14.0 # 切换版本 [example]
 nvm list # 查看已安装版本
 ```
 
