@@ -1,5 +1,7 @@
 欢迎来到 DeepTodos wiki!
 
+[README](https://github.com/[Li-Wend/DeepTodos](https://github.com/Li-Wend/DeepTodos?tab=readme-ov-file#readme)?tab=readme-ov-file#readme)
+
 ## 项目概述
 
 DeepTodos是一个现代化的个人生产力工具，旨在通过系统化的任务管理和安全保障，帮助用户提升效率。
