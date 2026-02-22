@@ -1,6 +1,6 @@
 欢迎来到 DeepTodos wiki!
 
-[README](https://github.com/[Li-Wend/DeepTodos](https://github.com/Li-Wend/DeepTodos?tab=readme-ov-file#readme)?tab=readme-ov-file#readme)
+[README](https://github.com/Li-Wend/DeepTodos?tab=readme-ov-file#readme)
 
 ## 项目概述
 
