@@ -2,15 +2,6 @@
 
 [README](https://github.com/Li-Wend/DeepTodos?tab=readme-ov-file#readme)
 
-### 前端 UI 设计规范
-
-使用 Pixso 进行前端 UI 设计。为团队建立一种可持续的、高效的协作秩序。
-
-Pixso 设计文件只有被指定的协作者才有访问权限。
-
-[邀请您加入 Pixso 设计文件「DeepTodos 设计文件」](https://pixso.cn/app/design/i8mKsgtnWmgJ1KeYW4_NPA?file_type=10&icon_type=1&page-id=2%3A2&item-id=24%3A63)
-
-
 ***
 
 ## 学习笔记
