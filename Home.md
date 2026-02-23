@@ -4,60 +4,6 @@
 
 ***
 
-## 技术架构
-
-<details>
-
-<summary><h3>后端技术架构(点击查看详情)</h3></summary>
-
-核心框架
-
-* uv - 项目管理
-
-* venv - 虚拟环境
-
-* Python 3.8+​ - 编程语言
-
-* SQLAlchemy 2.0+ - 同步异步 ORM
-
-* FastAPI​ - 现代、快速（高性能）的 Web 框架
-
-* FastAPI-Users​ - 用户认证管理库
-
-</details>
-
-<details>
-
-<summary><h3>前端技术架构(点击查看详情)</h3></summary>
-
-核心框架
-
-* nvm - 管理 Node 版本
-
-* pnpm - 项目搭建与依赖管理
-
-* Vite - 脚手架搭建
-
-* Vue3 + Composition API - 现代、轻量、性能好
-
-* Vue Router - 处理前端路由
-
-> unplugin-vue-router - 基于文件的自动路由
-
-> vite-plugin-vue-layouts - 全局布局设置
-
-* Pinia - 状态管理
-
-* Pixso - UI 设计与管理 - 自定义 UI 组件
-
-* Typescript
-
-* SCSS
-
-</details>
-
-***
-
 ## 开发指南
 
 开发指南文档旨在为所有开发人员提供统一、标准的开发规范、环境配置、工作流程和最佳实践。确保团队成员能够快速上手，保持代码风格一致，提高协作效率和项目可维护性。
