@@ -16,9 +16,9 @@
 
 ## API文档
 
-后端 FastAPI 文档自动生成： 
+Swagger UI文档: http://localhost:8000/docs
 
-访问API文档: http://localhost:8000/docs
+ReDoc文档: http://localhost:8000/redoc
 
 ***
 
