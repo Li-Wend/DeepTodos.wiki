@@ -10,10 +10,6 @@
 
 ***
 
-## 问题解决方案
-
-***
-
 ## API文档
 
 Swagger UI文档: http://localhost:8000/docs
