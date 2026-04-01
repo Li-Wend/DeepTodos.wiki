@@ -16,6 +16,8 @@ Swagger UI文档: http://localhost:8000/docs
 
 ReDoc文档: http://localhost:8000/redoc
 
+openapi.json文件: http://localhost:8000/openapi.json
+
 ***
 
 ## 日志
